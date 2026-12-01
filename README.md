@@ -9,7 +9,7 @@ Data is from Hughes, Wilhelm and Wang (2023) PAJID Scores for State Supreme Cour
 ![State Supreme Court Ideology Often Diverges from State Citizens](court_ideology.png)
 
 ## Tools
-R, ggplot2 
+R,RStudio, tidyverse(ggplot2)
 
 ## How to Run
 Open the .R file in RStudio and run all chunks.
