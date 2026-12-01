@@ -1,4 +1,4 @@
-# State Supreme Court Ideology of Diverges from Citizen Ideology 
+# State Supreme Court Ideology often Diverges from Citizen Ideology 
 
 Map of the difference between State Supreme Court Ideology on PAJID scale and citizen ideology in each US State with insets on how that has changed over time in Washington and Texas. 
 
